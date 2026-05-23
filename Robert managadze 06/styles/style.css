@@ -1,0 +1,150 @@
+.container{display: inline-block;margin-top: 15%;margin-top: 20%;}
+.img-earth{width: 300px;height: 300px;display: inline-block;position: fixed;animation: "earth" 10s linear infinite;}
+.img-venera{width: 300px;height: 300px;display: inline-block;position: fixed;animation: "venera" 10s linear infinite ;}
+.img-mars{width: 300px;height: 300px;display: inline-block;position: fixed;animation: "mars" 10s linear infinite ;}
+.img-jupiter{width: 300px;height: 300px;display: inline-block;position: fixed;animation: "jupiter" 10s linear  infinite ;}
+.img-saturn{width: 300px;height: 300px;display: inline-block;position: fixed;animation: "saturn" 10s linear  infinite ;}
+.img-neptune{width: 300px;height: 300px;display: inline-block;position: fixed;animation: "neptune" 10s linear infinite ;}
+.img-uranus{width: 300px;height: 300px;display: inline-block;position: fixed;animation: "uranus" 10s linear infinite ;}
+.img-mercury{width: 300px;height: 300px;display: inline-block;position: fixed;animation: "mercury" 10s linear infinite ;}
+
+.img-earth1{width: 300px;height: 300px;display: inline-block;position: fixed;animation: "earth" 10s linear infinite;animation-delay: 4s;transform: translateX(-300px);}
+.img-venera1{width: 300px;height: 300px;display: inline-block;position: fixed;animation: "venera" 10s linear infinite ;animation-delay: 4s;transform: translateX(-600px);}
+.img-mars1{width: 300px;height: 300px;display: inline-block;position: fixed;animation: "mars" 10s linear infinite ;animation-delay: 4s;transform: translateX(-900px);}
+.img-jupiter1{width: 300px;height: 300px;display: inline-block;position: fixed;animation: "jupiter" 10s linear  infinite ;animation-delay: 4s;transform: translateX(-1200px);}
+.img-saturn1{width: 300px;height: 300px;display: inline-block;position: fixed;animation: "saturn" 10s linear  infinite ;animation-delay: 4s;transform: translateX(-1800px);}
+.img-neptune1{width: 300px;height: 300px;display: inline-block;position: fixed;animation: "neptune" 10s linear infinite ;animation-delay: 4s;transform: translateX(-2100px);}
+.img-uranus1{width: 300px;height: 300px;display: inline-block;position: fixed;animation: "uranus" 10s linear infinite ;animation-delay: 4s;transform: translateX(-2400px);}
+.img-mercury1{width: 300px;height: 300px;display: inline-block;position: fixed;animation: "mercury" 10s linear infinite ;animation-delay: 4s;transform: translateX(-1500px);}
+
+
+.body {background-image: url(../img/photo-1518066000714-58c45f1a2c0a.avif);background-repeat: no-repeat;background-size: cover;}
+    
+@keyframes earth {
+0%{transform: translateX(-300px);}
+5%{transform: translateX(0px);}
+10%{transform: translateX(300px);}
+15%{transform: translateX(600px);}
+20%{transform: translateX(900px);}
+25%{transform: translateX(1200px);}
+30%{transform:translateX(1500px)}
+35%{transform: translateX(1800px);}
+40%{transform: translateX(2100px);}
+100%{transform: translateX(11000px);}
+    
+}
+    
+@keyframes venera {
+ 0%{transform: translateX(-600px);}
+5%{transform: translateX(-300px);}
+10%{transform: translateX(0px);}
+15%{transform: translateX(300px);}
+20%{transform: translateX(600px);}
+25%{transform: translateX(900px);}
+30%{transform:translateX(1200px)}
+35%{transform: translateX(1500px);}
+40%{transform: translateX(1800px);}
+100%{transform: translateX(13000px);}
+    
+}
+
+@keyframes mars {
+  0%{transform: translateX(-900px);}
+5%{transform: translateX(-600px);}
+10%{transform: translateX(-300px);}
+15%{transform: translateX(0px);}
+20%{transform: translateX(300px);}
+25%{transform: translateX(600px);}
+30%{transform:translateX(900px)}
+35%{transform: translateX(1200px);}
+40%{transform: translateX(1500px);}
+45%{transform: translateX(1800px);}
+100%{transform: translateX(15000px);}
+}
+
+@keyframes jupiter {  
+ 0%{transform: translateX(-1200px);}
+5%{transform: translateX(-900px);}
+10%{transform: translateX(-600px);}
+15%{transform: translateX(-300px);}
+20%{transform: translateX(0px);}
+25%{transform: translateX(300px);}
+30%{transform:translateX(600px)}
+35%{transform: translateX(900px);}
+40%{transform: translateX(1200px);}
+45%{transform: translateX(1500px);}
+50%{transform: translateX(1800px);}
+100%{transform: translateX(18000px);}
+}
+
+@keyframes mercury {  
+ 0%{transform: translateX(-1500px);}
+5%{transform: translateX(-1200px);}
+10%{transform: translateX(-900px);}
+15%{transform: translateX(-600px);}
+20%{transform: translateX(-300px);}
+25%{transform: translateX(0px);}
+30%{transform:translateX(300px)}
+35%{transform: translateX(600px);}
+40%{transform: translateX(900px);}
+45%{transform: translateX(1200px);}
+50%{transform: translateX(1500px);}
+55%{transform: translateX(1800px);}
+100%{transform: translateX(21000px);}
+}
+
+
+
+@keyframes saturn {  
+ 0%{transform: translateX(-1800px);}
+5%{transform: translateX(-1500px);}
+10%{transform: translateX(-1200px);}
+15%{transform: translateX(-900px);}
+20%{transform: translateX(-600px);}
+25%{transform: translateX(-300px);}
+30%{transform:translateX(0px)}
+35%{transform: translateX(300px);}
+40%{transform: translateX(600px);}
+45%{transform: translateX(900px);}
+50%{transform: translateX(1200px);}
+55%{transform: translateX(1500px);}
+60%{transform: translateX(1800px);}
+100%{transform: translateX(23000px);}
+}
+
+@keyframes neptune {  
+0%{transform: translateX(-2100px);}   
+5%{transform: translateX(-1800px);}
+10%{transform: translateX(-1500px);}
+15%{transform: translateX(-1200px);}
+20%{transform: translateX(-900px);}
+25%{transform: translateX(-600px);}
+30%{transform: translateX(-300px);}
+35%{transform:translateX(0px)}
+40%{transform: translateX(300px);}
+45%{transform: translateX(600px);}
+50%{transform: translateX(900px);}
+55%{transform: translateX(1200px);}
+60%{transform: translateX(1500px);}
+65%{transform: translateX(1800px);}
+100%{transform: translateX(25000px);}
+}
+
+@keyframes uranus {
+0%{transform: translateX(-2400);}  
+5%{transform: translateX(-2100px);}   
+10%{transform: translateX(-1800px);}
+15%{transform: translateX(-1500px);}
+20%{transform: translateX(-1200px);}
+25%{transform: translateX(-900px);}
+30%{transform: translateX(-600px);}
+35%{transform: translateX(-300px);}
+40%{transform:translateX(0px)}
+45%{transform: translateX(300px);}
+50%{transform: translateX(600px);}
+55%{transform: translateX(900px);}
+60%{transform: translateX(1200px);}
+65%{transform: translateX(1500px);}
+70%{transform: translateX(1800px);}
+100%{transform: translateX(28000px);}
+}
